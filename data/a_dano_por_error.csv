@@ -1,0 +1,6 @@
+﻿,"entrenamiento, últimos 100",evaluación sin exploración
+Corregido (sin errores),208.64,201.7
+Solo error 1 (gamma = 0),12.56,12.5
+Solo error 2 (epsilon no baja),22.13,92.9
+Solo error 3 (nunca explora),9.32,9.35
+Solo error 4 (reemplaza Q),86.44,72.25
